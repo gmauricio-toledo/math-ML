@@ -16,7 +16,7 @@ El objetivo de este proyecto es modelar un problema de aprendizaje supervisado (
 
 1. Incorporación de texto: Integra el título (`title`) y las etiquetas (`tags`) como variables predictoras.
 2. Comparación de representaciones: Evalúa al menos dos enfoques para convertir el texto en vectores numéricos:
-   - Un método basado en frecuencias de palabras (Bag-of-Words o TF-IDF, acompañado de reducción de dimensionalidad como TruncatedSVD).
+   - Un método basado en frecuencias de palabras (Bag-of-Words o TF-IDF, acompañado de reducción de dimensionalidad).
    - Un método basado en representaciones densas preentrenadas (por ejemplo, modelos de Sentence-Transformers).
 3. Transformación de variables.
 
@@ -29,7 +29,7 @@ El objetivo de este proyecto es modelar un problema de aprendizaje supervisado (
 ## 4. Modelado: ML clásico y Deep Learning
 
 1. Modelos clásicos: Entrena y ajusta hiperparámetros de al menos dos familias distintas de aprendizaje automático clásico.
-2. Red neuronal (MLP): Diseña, entrena y regulariza un perceptrón multicapa (MLP) utilizando PyTorch o TensorFlow. Experimenta con la arquitectura, funciones de activación, tasa de aprendizaje y técnicas de regularización (Dropout, decaimiento de pesos o Early Stopping).
+2. Red neuronal (MLP): Diseña, entrena y regulariza un perceptrón multicapa (MLP) utilizando Keras-TensorFlow. Experimenta con la arquitectura, funciones de activación, tasa de aprendizaje y técnicas de regularización (Dropout, decaimiento de pesos o Early Stopping).
 3. Reporta el mejor modelo de ML clásico y el mejor modelo de DL, evalúa ambos sobre el conjunto de prueba.
 
 ## 5. Evaluación en otro país
